@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Liên Hệ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Chuyển đến nội dung chính</a>
+
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="gallery.html">Bộ Sưu Tập</a></li>
+                <li><a href="contact.html" class="active">Liên Hệ</a></li> </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+    <h1>Gửi tin nhắn cho tôi</h1>
+    
+    <div class="contact-wrapper">
+        
+        <div class="contact-image">
+            <img src="https://picsum.photos/400/300" alt="Hình ảnh hòm thư đại diện cho mục liên hệ">
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+            <div class="form-group">
+                <label for="name">Họ và tên của bạn:</label>
+                <input type="text" id="name" name="name" required placeholder="Nhập họ tên...">
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Địa chỉ Email:</label>
+                <input type="email" id="email" name="email" required placeholder="Nhập email...">
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Nội dung lời nhắn:</label>
+                <textarea id="message" name="message" rows="5" required placeholder="Nhập lời nhắn..."></textarea>
+            </div>
+            
+            <button type="submit" class="btn-submit">Gửi đi</button>
+        </form>
+
+    </div>
+</main>
+
+    <footer><p>&copy; 2026 - Dự án của tôi</p></footer>
+</body>
+</html>
